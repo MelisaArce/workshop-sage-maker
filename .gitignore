@@ -1,0 +1,57 @@
+# Archivos sensibles
+.env
+.env.*
+
+# Archivos de log
+*.log
+logs/
+**/logs/
+
+# Archivos de bases de datos
+*.db
+*.sqlite
+*.sql
+*.dump
+postgres-init/
+plugins/
+checkpoint/
+# Volúmenes y montajes de Docker
+volumes/
+
+tmp/
+output/
+__pycache__/
+*.pyc
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+
+
+# VSCode
+.vscode/
+
+# Docker
+**/.docker-compose.override.yml
+docker-compose.override.yml
+
+# Archivos temporales y binarios
+*.tar
+*.pid
+*.bak
+*.swp
+
+# Pytest y testing
+.cache/
+.tox/
+pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Carpeta util (solo archivos temporales)
+util/*.log
+util/*.tmp
+util/__pycache__/
+utils/
